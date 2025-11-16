@@ -1,0 +1,11 @@
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/ApiClient.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/MainApp.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/dto/ActivityDto.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/dto/ActivityType.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/dto/CustomerDto.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/dto/LeadDto.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/dto/LeadStatus.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/ui/ActivitiesView.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/ui/AnalyticsView.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/ui/CustomersView.java
+/Users/danieltouma/IdeaProjects/mini-crm/desktop/src/main/java/com/example/minicrm/desktop/ui/LeadsView.java
